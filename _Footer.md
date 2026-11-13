@@ -1,6 +1,10 @@
 
 [the-immersive-vision-kit](https://techesoterica.com/the-immersive-vision-kit/)
 
+pranavlal used that glasses. Interesting, that I find someone, who interesded exactly same of my and my family researches ©1932. great to meet such people, but interesting to talk to him personally! who knows how we could help to each others researches and to Blind Society off course! By my observations on researches from early 70's, people with see deffect already have to freely walk in Metro on special wave ways for people with such deffect! 
+
+ ... But! When I began interested to Braille automatised translator, I get to know that Braille ABC's are so much as random created languages (excluded from main cernel or enad vettenskappliga dialekts, eller språk, som för Physic, Chemie, Meteorology etc). So I get question, I blind people goes to other country, have they to learn other Braille? ... and unswer was Yes! and I understood why ar so burocratic that brunch, tyvärr!
+
 [<img width="600" height="478" alt="image" src="https://github.com/user-attachments/assets/e4a46807-114c-4059-8edc-fb5a096db3f5" />
 ](https://www.youtube.com/watch?v=BTxL-A9gXJ4)
 
