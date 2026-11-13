@@ -5,6 +5,8 @@ pranavlal used that glasses. Interesting, that I find someone, who interesded ex
 
  ... But! When I began interested to Braille automatised translator, I get to know that Braille ABC's are so much as random created languages (excluded from main cernel or enad vettenskappliga dialekts, eller språk, som för Physic, Chemie, Meteorology etc). So I get question, I blind people goes to other country, have they to learn other Braille? ... and unswer was Yes! and I understood why ar so burocratic that brunch, tyvärr!
 
+**my eglish are not perfect and it have not to be a perfect att all, so I not apologises!**
+
 [<img width="600" height="478" alt="image" src="https://github.com/user-attachments/assets/e4a46807-114c-4059-8edc-fb5a096db3f5" />
 ](https://www.youtube.com/watch?v=BTxL-A9gXJ4)
 
