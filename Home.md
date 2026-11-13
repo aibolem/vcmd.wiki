@@ -14,7 +14,7 @@ VOICeCmd is a utility that allows remote control of the vOICe from the commandli
 
 [opensource.google](https://opensource.google/)
 
-[<img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/591282ad-f44f-4485-a5dd-9cae73e70ec8" />
+[<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/591282ad-f44f-4485-a5dd-9cae73e70ec8" />
 ](https://opensource.google/)
 
 [developers.google.com](https://developers.google.com/)
