@@ -1,4 +1,4 @@
-[Defines-vOICeCmd-and-explains-it's-usage](https://github.com/aibolem/vcmd/wiki/Defines-vOICeCmd-and-explains-it's-usage)
+[vcmd Defines-vOICeCmd-and-explains-it's-usage](https://github.com/aibolem/vcmd/wiki/Defines-vOICeCmd-and-explains-it's-usage)
 
 # Introduction #
 > vOICeCmd is a utility that allows remote control of the [vOICe](http://www.seeingwithsound.com/winvoice.htm) from the commandline. The vOICe uses windows messages as a remote control mechanism. This approach though easy-to-use cannot be used by the average user primarily because it involves a lot of programming. This utility is a wrapper around that functionality. Now, the entire interface of the vOICe can be accessed using simple to use commandline commands.
